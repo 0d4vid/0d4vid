@@ -5,7 +5,7 @@
 I build AI systems that work on real business data: assistants that answer from company documents, automated workflows and machine-learning models, along with the web apps that put them in front of users.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d4vid.is--a.dev-111827?style=flat-square)](https://0d4vid.is-a.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jordan--nonagni-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jordan-nonagni)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-david--jordan--nonagni-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/david-jordan-nonagni)
 [![Email](https://img.shields.io/badge/Email-nonagnijordan%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nonagnijordan@gmail.com)
 
 ### What I do
